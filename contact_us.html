@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - ExploreWorld</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7f8;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #17252a;
+            padding: 20px 35px;
+        }
+
+        .logo {
+            color: #3aafa9;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        .nav-links a:hover {
+            color: #3aafa9;
+        }
+
+        .contact-section {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 40px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+        }
+
+        .contact-section h1 {
+            text-align: center;
+            color: #17252a;
+            margin-bottom: 15px;
+            font-size: 36px;
+        }
+
+        .contact-section > p {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 35px;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        .contact-form textarea {
+            height: 130px;
+            resize: vertical;
+        }
+
+        .contact-form button {
+            padding: 13px;
+            background-color: #3aafa9;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .contact-form button:hover {
+            background-color: #2b7a78;
+        }
+
+        .contact-info {
+            padding: 15px;
+            line-height: 2;
+        }
+
+        .contact-info h2 {
+            color: #17252a;
+            margin-bottom: 15px;
+        }
+
+        .contact-info p {
+            color: #555;
+            margin-bottom: 12px;
+        }
+
+        @media (max-width: 700px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .contact-section {
+                margin: 25px 15px;
+                padding: 25px;
+            }
+
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">ExploreWorld</div>
+
+        <div class="nav-links">
+            <a href="travel_recommendation.html">Home</a>
+            <a href="about_us.html">About Us</a>
+            <a href="contact_us.html">Contact Us</a>
+        </div>
+    </nav>
+
+    <section class="contact-section">
+
+        <h1>Contact Us</h1>
+
+        <p>
+            Have a question or need help planning your next journey?
+            Get in touch with us. We would love to hear from you!
+        </p>
+
+        <div class="contact-container">
+
+            <form class="contact-form">
+
+                <input
+                    type="text"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    placeholder="Your Email"
+                    required
+                >
+
+                <textarea
+                    placeholder="Write your message here..."
+                    required
+                ></textarea>
+
+                <button type="submit">Submit</button>
+
+            </form>
+
+            <div class="contact-info">
+
+                <h2>Get in Touch</h2>
+
+                <p><strong>Email:</strong> info@exploreworld.com</p>
+
+                <p><strong>Phone:</strong> +1 234 567 890</p>
+
+                <p><strong>Address:</strong> 123 Travel Street, New York, USA</p>
+
+                <p>
+                    Our team is always ready to help you
+                    discover your next destination.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+</html>

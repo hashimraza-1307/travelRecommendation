@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ExploreWorld - Travel Recommendations</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* NAVBAR */
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #17252a;
+            padding: 15px 35px;
+        }
+
+        .logo {
+            color: #3aafa9;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        .nav-links a:hover {
+            color: #3aafa9;
+        }
+
+        /* SEARCH BOX */
+
+        .search-box {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .search-box input {
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            width: 190px;
+        }
+
+        .search-box button {
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            background-color: #3aafa9;
+            color: white;
+        }
+
+        .search-box button:hover {
+            background-color: #2b7a78;
+        }
+
+        /* HERO SECTION */
+
+        .hero {
+            min-height: calc(100vh - 65px);
+            background:
+                linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+                url("images/travel-background.jpg");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            padding: 60px;
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 650px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .book-btn {
+            padding: 14px 25px;
+            background-color: #3aafa9;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .book-btn:hover {
+            background-color: #2b7a78;
+        }
+
+        /* SEARCH RESULTS SECTION */
+
+        #results-section {
+            padding: 40px;
+            display: none;
+            background-color: #f4f7f8;
+        }
+
+        #results-heading {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #17252a;
+        }
+
+        #results-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .result-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        .result-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .result-card h3 {
+            padding: 15px 15px 5px;
+            color: #2b7a78;
+        }
+
+        .result-card p {
+            padding: 10px 15px 20px;
+            line-height: 1.6;
+            color: #555;
+        }
+
+        /* SOCIAL LINKS */
+
+        .social-links {
+            position: fixed;
+            bottom: 25px;
+            left: 25px;
+            display: flex;
+            gap: 15px;
+        }
+
+        .social-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 900px) {
+
+            nav {
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+
+        }
+
+        @media (max-width: 700px) {
+
+            nav {
+                flex-direction: column;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .search-box {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero {
+                padding: 30px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            #results-container {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+
+        <div class="logo">ExploreWorld</div>
+
+        <div class="nav-links">
+            <a href="travel_recommendation.html">Home</a>
+            <a href="about_us.html">About Us</a>
+            <a href="contact_us.html">Contact Us</a>
+        </div>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Enter a destination..."
+            >
+
+            <button id="searchBtn">Search</button>
+
+            <button id="clearBtn">Clear</button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Explore the World, Discover Yourself</h1>
+
+            <p>
+                Discover beautiful beaches, historic temples, and
+                amazing countries around the world. Explore new
+                destinations, experience different cultures, and
+                create unforgettable travel memories with ExploreWorld.
+            </p>
+
+            <button class="book-btn">Book Now</button>
+
+        </div>
+
+    </section>
+
+
+    <!-- SEARCH RESULTS SECTION -->
+
+    <section id="results-section">
+
+        <h2 id="results-heading"></h2>
+
+        <div id="results-container"></div>
+
+    </section>
+
+
+    <!-- SOCIAL LINKS -->
+
+    <div class="social-links">
+
+        <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+
+        <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+
+        <a href="https://www.youtube.com/" target="_blank">YouTube</a>
+
+    </div>
+
+
+    <!-- JAVASCRIPT FILE -->
+
+    <script src="travel_recommendation.js"></script>
+
+</body>
+
+</html>

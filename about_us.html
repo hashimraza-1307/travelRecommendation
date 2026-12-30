@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - ExploreWorld</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7f8;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #17252a;
+            padding: 20px 35px;
+        }
+
+        .logo {
+            color: #3aafa9;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        .nav-links a:hover {
+            color: #3aafa9;
+        }
+
+        .about-section {
+            text-align: center;
+            padding: 60px 30px;
+        }
+
+        .about-section h1 {
+            font-size: 40px;
+            color: #17252a;
+            margin-bottom: 20px;
+        }
+
+        .about-section p {
+            max-width: 850px;
+            margin: auto;
+            font-size: 17px;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        .team-section {
+            padding: 30px 50px 60px;
+            text-align: center;
+        }
+
+        .team-section h2 {
+            font-size: 32px;
+            color: #17252a;
+            margin-bottom: 30px;
+        }
+
+        .team-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .team-card {
+            background-color: white;
+            padding: 30px 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        .team-card h3 {
+            color: #2b7a78;
+            margin-bottom: 10px;
+        }
+
+        .team-card p {
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .guidance {
+            background-color: #def2f1;
+            padding: 40px;
+            margin: 0 50px 50px;
+            border-radius: 10px;
+        }
+
+        .guidance h2 {
+            color: #17252a;
+            margin-bottom: 15px;
+        }
+
+        .guidance ul {
+            padding-left: 25px;
+            line-height: 2;
+            color: #444;
+        }
+
+        @media (max-width: 700px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .team-container {
+                grid-template-columns: 1fr;
+            }
+
+            .guidance {
+                margin: 0 20px 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">ExploreWorld</div>
+
+        <div class="nav-links">
+            <a href="travel_recommendation.html">Home</a>
+            <a href="about_us.html">About Us</a>
+            <a href="contact_us.html">Contact Us</a>
+        </div>
+    </nav>
+
+    <section class="about-section">
+        <h1>About ExploreWorld</h1>
+
+        <p>
+            Welcome to ExploreWorld! We are passionate about helping
+            people discover beautiful destinations around the world.
+            Our goal is to make travel planning easier by providing
+            recommendations for amazing beaches, historic temples,
+            and wonderful countries. We believe every journey creates
+            new experiences and unforgettable memories.
+        </p>
+    </section>
+
+    <section class="team-section">
+        <h2>Our Team</h2>
+
+        <div class="team-container">
+
+            <div class="team-card">
+                <h3>John Smith</h3>
+                <p><strong>Role:</strong> Team Lead</p>
+                <p>Responsible for managing the team and coordinating project activities.</p>
+            </div>
+
+            <div class="team-card">
+                <h3>Sarah Johnson</h3>
+                <p><strong>Role:</strong> Developer</p>
+                <p>Responsible for developing and maintaining the website.</p>
+            </div>
+
+            <div class="team-card">
+                <h3>David Brown</h3>
+                <p><strong>Role:</strong> Designer</p>
+                <p>Responsible for website design and improving user experience.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="guidance">
+        <h2>Our Team Guidelines</h2>
+
+        <ul>
+            <li>Work together and communicate effectively.</li>
+            <li>Complete assigned tasks within deadlines.</li>
+            <li>Maintain high-quality standards in every task.</li>
+            <li>Support other team members whenever needed.</li>
+            <li>Focus on providing the best experience to our users.</li>
+        </ul>
+    </section>
+
+</body>
+</html>
